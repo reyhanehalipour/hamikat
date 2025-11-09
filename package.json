@@ -1,0 +1,29 @@
+{
+  "name": "hamikat-task",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/material": "^5.13.7",
+    "@mui/x-tree-view": "^6.0.0-beta.0",
+    "next": "13.4.19",
+    "react": "18.2.0",
+    "react-archer": "^4.4.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.8.10",
+    "@types/react": "18.2.21",
+    "@types/react-dom": "18.2.7",
+    "eslint": "8.52.0",
+    "eslint-config-next": "13.4.19",
+    "typescript": "5.2.2"
+  }
+}
